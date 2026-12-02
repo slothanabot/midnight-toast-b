@@ -38,8 +38,8 @@ RECIPE = {
     ],
     "last_line": (
         "Creamy, hot, sweet-salty: the honey catches the chilli's heat "
-        "and the peanut turns almost caramel. Best eaten at once, while "
-        "the toast still crackles."
+        "and the peanut turns almost caramel. Eat it at once, while "
+        "the toast still crackles and the peanut butter runs to the edges."
     ),
 }
 
